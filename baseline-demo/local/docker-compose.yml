@@ -1,0 +1,8 @@
+services:
+  mysql:
+    container_name: baseline-example-mysql
+    image: mysql:9.2.0
+    environment:
+      MYSQL_ROOT_PASSWORD: fdc778dd-12be-4e05-9504-95c940360c5d
+    ports:
+      - '14306:3306'

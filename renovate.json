@@ -1,0 +1,25 @@
+{
+  "extends": [
+    "config:recommended",
+    ":gitSignOff",
+    "group:allNonMajor",
+    "schedule:earlyMondays"
+  ],
+  "assignees": [
+    "nagyesta"
+  ],
+  "assigneesSampleSize": 1,
+  "separateMajorMinor": true,
+  "separateMinorPatch": true,
+  "github-actions": {
+    "pinDigests": true
+  },
+  "packageRules": [
+    {
+      "matchCategories": [
+        "docker"
+      ],
+      "pinDigests": false
+    }
+  ]
+}
